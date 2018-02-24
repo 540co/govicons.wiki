@@ -4,8 +4,6 @@ Welcome to the govicons wiki!
 
 Gov Icons is a icon font and CSS toolkit with 129 government themed icons, for easy scalable vector graphics on projects that needs government based icons. Gov Icons is created and maintained by [540](http://540.co).
 
-![](https://media1.giphy.com/media/5ME9j9hbSJYrK/200.gif)
-
 ## Getting started
 
 - Download and place the entire `govicons` directory into your project
