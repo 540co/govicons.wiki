@@ -10,3 +10,8 @@ If you’d rather manage your icons like a set of glyphs or typeface, you can us
 5. Create a text layer in your, and paste the icon into a line of text in your document (.psd, .ai, .sketch, .doc, .ppt, etc.).
 
 Alternatively in Illustrator, you can see all of your icon font’s symbols at once by viewing the glyphs panel. Create a text layer and select an icon from the panel to insert it into the layer.
+
+## Raw SVG
+
+1. Grab the icon you want from `raw-svg` directory.
+2. Insert it in your application.
