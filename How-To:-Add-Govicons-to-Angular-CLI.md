@@ -66,7 +66,7 @@ Create an empty file _variables.scss in src/.
 Add the following to _variables.scss:
 
 ```
-$gi-font-path : '../../node_modules/govicons/fonts';
+$gi-font-path : '../node_modules/govicons/fonts';
 ```
 
 In styles.scss add the following:
@@ -78,8 +78,8 @@ In styles.scss add the following:
 
 ## Test
 
-Run ng serve to run your application in develop mode, and navigate to http://localhost:4200.
-To verify Gov Icons has been set up correctly, change src/app/app.component.html to the following...
+Run `ng serve` to run your application in develop mode, and navigate to http://localhost:4200.
+To verify Gov Icons has been set up correctly, change `src/app/app.component.html` to the following...
 
 ```
 <h1> {{title}} <i class="gi gi-tank"></i></h1>
