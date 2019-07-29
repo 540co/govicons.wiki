@@ -66,14 +66,14 @@ Create an empty file _variables.scss in src/.
 Add the following to _variables.scss:
 
 ```
-$gi-font-path : '../node_modules/font-awesome/fonts';
+$gi-font-path : '../../node_modules/govicons/fonts';
 ```
 
 In styles.scss add the following:
 
 ```
 @import 'variables';
-@import '../node_modules/govicons/scss/gpvicons';
+@import '../node_modules/govicons/scss/govicons';
 ```
 
 ## Test
